@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kowsikan S - Generative AI Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">KS</div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="scroll-progress"></div>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" aria-label="Back to top">&#8679;</button>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">KS</div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#coding-profiles" class="nav-link">Profiles</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-content">
+            <img src="assets/MINE JPG1.jpeg" alt="Kowsikan S" class="profile-pic">
+            <h1 class="hero-title">Kowsikan S</h1>
+            <p class="hero-tagline" id="typed-text"></p>
+            <p class="hero-description">Computer Science Engineering graduate focused on Generative AI, agentic systems, and scalable software solutions.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                <a href="assets/Kowsikan-S-Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Computer Science and Engineering graduate focused on Generative AI and agentic AI, with six months of hands-on internship experience building practical AI applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-groups">
+                <div class="skills-group reveal-item">
+                    <h3>Programming &amp; Web Technologies</h3>
+                    <div class="skills-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span>
+                        <span>Python</span><span>PHP</span><span>MySQL</span><span>Database</span>
+                    </div>
+                </div>
+                <div class="skills-group reveal-item">
+                    <h3>Generative AI</h3>
+                    <div class="skills-tags">
+                        <span>LLMs</span><span>Prompt Engineering</span><span>RAG</span><span>Agentic AI</span>
+                        <span>OpenAI Embeddings</span><span>Amazon Titan Embeddings</span><span>Vector Databases</span>
+                    </div>
+                </div>
+                <div class="skills-group reveal-item">
+                    <h3>AI Frameworks &amp; NLP</h3>
+                    <div class="skills-tags">
+                        <span>LangChain</span><span>LangGraph</span><span>NLP</span>
+                        <span>Machine Learning (Regression)</span><span>Deep Learning</span>
+                    </div>
+                </div>
+                <div class="skills-group reveal-item">
+                    <h3>Cloud &amp; Application Development</h3>
+                    <div class="skills-tags">
+                        <span>Amazon Bedrock</span><span>AWS S3</span><span>AWS EC2</span><span>FastAPI</span><span>Streamlit</span>
+                    </div>
+                </div>
+                <div class="skills-group reveal-item">
+                    <h3>Tools</h3>
+                    <div class="skills-tags">
+                        <span>Jira</span><span>Jenkins</span><span>GitHub</span><span>Docker</span>
+                        <span>WinMerge</span><span>Postman</span><span>SoapUI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="experience education">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="education-timeline">
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">Jan 2026 – Jun 2026</span>
+                        <h3>Generative AI Intern</h3>
+                        <p class="timeline-institution">Centaur Billing IT Solutions · Chennai</p>
+                        <ul class="experience-points">
+                            <li>Developed Generative AI applications using Python and Amazon Bedrock.</li>
+                            <li>Explored LangChain and RAG for document-based AI applications.</li>
+                            <li>Contributed to application development, integration, testing, and chatbot improvements.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CODING PROFILES SECTION -->
+    <section id="coding-profiles" class="coding-profiles">
+        <div class="container">
+            <h2 class="section-title">Coding Profiles</h2>
+            <div class="profiles-grid">
+                <div class="profile-card tilt-card">
+                    <div class="profile-card-header">
+                        <span class="profile-icon">🟢</span>
+                        <h3>HackerRank</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="profile-stat">
+                            <span class="stat-label">Rating</span>
+                            <span class="stat-value">5⭐ in Problem Solving</span>
+                        </div>
+                        <div class="profile-stat">
+                            <span class="stat-label">Problems</span>
+                            <span class="stat-value"><span class="counter" data-target="200">0</span>+ problems solved</span>
+                        </div>
+                    </div>
+                    <a href="https://www.hackerrank.com/profile/kowsiks2005" class="profile-link" target="_blank" rel="noopener noreferrer">
+                        View Profile →
+                    </a>
+                </div>
+
+                <div class="profile-card tilt-card">
+                    <div class="profile-card-header">
+                        <span class="profile-icon">🟡</span>
+                        <h3>LeetCode</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="profile-stat">
+                            <span class="stat-label">Problems</span>
+                            <span class="stat-value">A few problems solved</span>
+                        </div>
+                        <div class="profile-stat">
+                            <span class="stat-label">Activity</span>
+                            <span class="stat-value">Active contest participant</span>
+                        </div>
+                    </div>
+                    <a href="https://leetcode.com/u/kowsi2005/" class="profile-link" target="_blank" rel="noopener noreferrer">
+                        View Profile →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card tilt-card reveal-item">
+                    <img src="assets/plant-cure-tech.jpg" alt="Plant Cure Tech" class="project-image">
+                    <div class="project-header">
+                        <h3>Plant Cure Tech</h3>
+                        <span class="project-year">2024–2025</span>
+                    </div>
+                    <p class="project-description">Users upload a plant image, and the AI model analyzes it to identify the likely disease. The app returns the prediction and a suitable soil recommendation. It is built with Python, Flask, and MySQL.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge">AI-Based</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/kowsikansenthilkumar/PLANT-DISEASE-PREDICTION" class="project-btn" target="_blank">GitHub</a>
+                        <a href="#" class="project-btn">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-card reveal-item">
+                    <img src="assets/exam-seating.jpg" alt="Exam Seating Management" class="project-image">
+                    <div class="project-header">
+                        <h3>Exam Seating Management</h3>
+                        <span class="project-year">2023–2024</span>
+                    </div>
+                    <p class="project-description">The system takes exam and course details, time slots, and room availability as input. Its AI-assisted allocation logic evaluates these constraints, assigns seats, and generates a seating plan while reducing scheduling conflicts and manual errors.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge">AI-Based</span>
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">PHP</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/kowsikansenthilkumar/Exam-seating-" class="project-btn" target="_blank">GitHub</a>
+                        <button id="open-demo-btn" class="project-btn" type="button">▶ Live Demo</button>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-card reveal-item">
+                    <img src="assets/genai-document-qa.png" alt="GenAI document Q&amp;A chatbot showing a RAG search result" class="project-image">
+                    <div class="project-header">
+                        <h3>GenAI Document Q&amp;A Chatbot</h3>
+                        <span class="project-year">Generative AI</span>
+                    </div>
+                    <p class="project-description">Built a document question-answering chatbot with Python and Amazon Bedrock Nova Pro. A LangChain RAG workflow chunks uploaded documents, creates embeddings, and retrieves relevant context. FastAPI powers the backend, with an interactive Streamlit interface.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Amazon Bedrock</span>
+                        <span class="tech-badge">LangChain</span>
+                        <span class="tech-badge">RAG</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">Streamlit</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/kowsikansenthilkumar/GEN-AI-BASED-QUESTION-ANSWER-BOT" class="project-btn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-card reveal-item">
+                    <img src="assets/petition.jpg" alt="Petition Management System" class="project-image">
+                    <div class="project-header">
+                        <h3>Petition Management System</h3>
+                        <span class="project-year">2024–2025</span>
+                    </div>
+                    <p class="project-description">Citizens register, submit a petition, and upload supporting documents. AI-assisted processing helps organize each request for review; the admin dashboard supports department assignment and reporting, while users track status from Pending to In Progress to Resolved.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge">AI-Based</span>
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/kowsikansenthilkumar/petition-for-government" class="project-btn" target="_blank">GitHub</a>
+                        <a href="#" class="project-btn">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022 – 2026</span>
+                        <h3>Bachelor of Engineering in Computer Science</h3>
+                        <p class="timeline-institution">M. Kumarasamy College of Engineering</p>
+                        <p class="timeline-detail">CGPA: <span class="counter" data-target="7.01" data-decimal="2">0</span></p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3>Higher Secondary School</h3>
+                        <p class="timeline-institution">Sri Vinayaga Matriculation Higher Secondary School</p>
+                        <p class="timeline-detail">Percentage: <span class="counter" data-target="82.6" data-decimal="1">0</span>%</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2020</span>
+                        <h3>Secondary School Leaving Certificate</h3>
+                        <p class="timeline-institution">Sri Vinayaga Matriculation Higher Secondary School</p>
+                        <p class="timeline-detail">Percentage: <span class="counter" data-target="82.6" data-decimal="1">0</span>%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-badge reveal-item">
+                    <img src="assets/Azure fundamentals.png.jpg" alt="Azure Certificate" class="cert-image">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Microsoft Azure Fundamentals Certified</h3>
+                    <a href="assets/Azure fundamentals.png.jpg" class="cert-link" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-badge reveal-item">
+                    <img src="assets/NPTEL IN Industrial IoT 4,0.jpg" alt="NPTEL Certificate" class="cert-image">
+                    <div class="cert-icon">📚</div>
+                    <h3>NPTEL – Introduction to Industry 4.0 and Internet of Things</h3>
+                    <a href="assets/NPTEL IN Industrial IoT 4,0.jpg" class="cert-link" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-badge reveal-item">
+                    <div class="cert-icon cert-icon-large">🌐</div>
+                    <h3>WordPress Portfolio Website Development</h3>
+                    <a href="#" class="cert-link" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-badge reveal-item">
+                    <img src="assets/STEP CERTIFICATION.PNG .jpg" alt="STEP Certification" class="cert-image">
+                    <div class="cert-icon">📖</div>
+                    <h3>STEP Plus English Proficiency Test</h3>
+                    <a href="assets/STEP CERTIFICATION.PNG .jpg" class="cert-link" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-badge reveal-item">
+                    <img src="assets/PAAVAI.png" alt="PAAVAI Certificate" class="cert-image">
+                    <div class="cert-icon">⭐</div>
+                    <h3>Paavai</h3>
+                    <a href="assets/PAAVAI.png" class="cert-link" target="_blank">View Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:7548849337">7548849337</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:kowsikans2502@gmail.com">kowsikans2502@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📍 Location</h3>
+                        <p>Namakkal, Tamil Nadu, India</p>
+                    </div>
+                    <div class="contact-social">
+                        <h3>Follow Me on</h3>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/kowsikan-s-b34336251/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+                            <a href="https://github.com/kowsikansenthilkumar" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="#">
+                    <div class="form-group floating-label-group">
+                        <input type="text" id="name" class="floating-input" placeholder=" " required>
+                        <label for="name" class="floating-label">Your Name</label>
+                    </div>
+                    <div class="form-group floating-label-group">
+                        <input type="email" id="email" class="floating-input" placeholder=" " required>
+                        <label for="email" class="floating-label">Your Email</label>
+                    </div>
+                    <div class="form-group floating-label-group">
+                        <textarea id="message" class="floating-input" placeholder=" " rows="5" required></textarea>
+                        <label for="message" class="floating-label">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-cta">
+                <a href="assets/Kowsikan-S-Resume.pdf" class="btn btn-primary btn-large" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Kowsikan S. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div id="video-modal" onclick="if(event.target===this){this.style.display='none';document.getElementById('demo-video').pause();document.getElementById('demo-video').currentTime=0;}" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.88);z-index:99999;align-items:center;justify-content:center;">
+        <div style="position:relative;width:90%;max-width:900px;">
+            <button onclick="document.getElementById('video-modal').style.display='none';document.getElementById('demo-video').pause();document.getElementById('demo-video').currentTime=0;" style="position:absolute;top:-42px;right:0;background:none;border:2px solid #00e5ff;color:#00e5ff;font-size:1.4rem;padding:4px 14px;border-radius:6px;cursor:pointer;">✕ Close</button>
+            <video id="demo-video" src="assets/exam-demo.mp4" controls style="width:100%;border-radius:10px;box-shadow:0 0 40px rgba(0,229,255,0.3);"></video>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
